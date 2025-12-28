@@ -1,0 +1,9 @@
+{
+    "name": "TamilMV",
+    "id": "com.antigravity.tamilmv",
+    "version": 1,
+    "versionName": "1.0.0",
+    "author": "Antigravity",
+    "description": "Cloudstream extension for 1TamilMV (Magnet Links)",
+    "pluginClassName": "com.antigravity.tamilmv.TamilMVPlugin"
+}
